@@ -1,16 +1,16 @@
-"""Structural figures for the report.
+"""Structural diagrams of the cipher.
 
 The measured results are charts and belong in experiments.py. These are the
 diagrams: the shape of a round, how a change spreads, and what the
 authentication tag covers. They exist because those three things were only
-written down in prose, ASCII art or pseudocode, none of which survives being
-pasted into a report.
+written down in prose, ASCII art or pseudocode, none of which reads well as a
+figure.
 
 Everything that can be derived is derived. The diffusion figure works out
 which words depend on the changed one by running the dependency rule, rather
 than by colouring squares by hand, so it cannot disagree with the cipher.
 
-Run from the code/ directory:
+Run from the repository root:
 
     python -m analysis.diagrams
 """

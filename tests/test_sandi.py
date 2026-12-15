@@ -3,7 +3,7 @@
 Checks the published test vectors, the structural properties of the S-box,
 and the correctness of every layer built on the block cipher.
 
-Run from the code/ directory:
+Run from the repository root:
 
     python -m tests.test_sandi
     python -m unittest discover tests

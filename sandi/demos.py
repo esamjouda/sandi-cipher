@@ -7,7 +7,7 @@ The same holds elsewhere: repeated blocks are obvious once identical bytes
 carry identical colours, and an integrity check is convincing once the
 unprotected mode runs beside it and visibly notices nothing.
 
-These are written to be read from a projector and captured for a report, so
+These are written to be read from a projector and captured as screenshots, so
 the wording stays plain, long explanations are broken into points, and nothing
 refers to the project or to the other demonstrations by position.
 
@@ -1086,7 +1086,7 @@ class AnalysisTab(QWidget):
         # Why the sweep below is mostly "unreadable" while the example above
         # came out perfectly readable: the two are different regions, and the
         # difference is worth drawing out rather than leaving as a puzzle.
-        inner = ive_example = cbc_iv_end + 6
+        inner = cbc_iv_end + 6
         broken = bytearray(cbc_blob)
         broken[inner] ^= 0x01
         env = unpack(bytes(broken))

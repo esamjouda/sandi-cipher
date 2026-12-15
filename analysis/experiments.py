@@ -1,6 +1,6 @@
 """Experimental analysis of SANDI.
 
-Produces the measured results reported in the Discussion chapter.
+Produces the measured results quoted in the README.
 
     1. Parity distinguisher   why the linear layer needs an odd tap count
     2. Avalanche              bit diffusion against the round number
@@ -9,7 +9,7 @@ Produces the measured results reported in the Discussion chapter.
     5. ECB versus CBC         the identical-blocks weakness of ECB
     6. Performance            throughput at both key sizes
 
-Run from the code/ directory:
+Run from the repository root:
 
     python -m analysis.experiments              all experiments
     python -m analysis.experiments 1 3          selected experiments
@@ -486,10 +486,10 @@ def experiment_performance(blocks: int = 3000) -> None:
 # ---------------------------------------------------------------------------
 
 def write_figures(avalanche, mixing, directory: Path) -> None:
-    """Write the two measured charts used in the report.
+    """Write the two measured charts.
 
-    Styled to match the drawn diagrams so the report does not look like it
-    was assembled from two different tool sets. The vertical axis starts at
+    Styled to match the drawn diagrams so the figures do not look like they
+    were assembled from two different tool sets. The vertical axis starts at
     zero: the claim being made is "about half of 128 bits", and an axis that
     starts at 16 makes a flat line look like a climb.
     """
